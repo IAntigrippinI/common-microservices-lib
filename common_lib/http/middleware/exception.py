@@ -1,10 +1,14 @@
-from typing import Callable, Any
 
 from fastapi import Request, Response
 from fastapi.responses import JSONResponse
 
-from ...exc import ApplicationError, NotFoundError, ConflictError, PermissionDeniedError, UnauthorizedError
-
+from ...exc import (
+    ApplicationError,
+    ConflictError,
+    NotFoundError,
+    PermissionDeniedError,
+    UnauthorizedError,
+)
 
 status_codes = (
     (NotFoundError, 404),
